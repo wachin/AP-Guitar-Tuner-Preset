@@ -16,7 +16,12 @@ You can download AP Guitar Tuner from Softpedia:
 
 **Important: Use the 64-bit (x64) version only.**
 
-The 64-bit version is portable and includes several program files, including the `preset.txt` file that stores the available tuning presets.
+![](images/02-chosse-x64.png)
+
+The 64-bit version is portable and includes several program files, including the `preset.txt` file that stores the available tuning presets:
+
+
+
 
 The 32-bit version has not been tested, so compatibility with this preset file cannot be guaranteed.
 
